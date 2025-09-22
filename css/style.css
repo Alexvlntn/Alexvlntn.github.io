@@ -1,0 +1,82 @@
+/* REDEFINE LA PROPORCION DE UN REM A 1REM = 16PX */
+html{
+    font-size: 62.50%;
+}
+/* DEFINE EL TAMAÑO ABSOLUTO DE LA FUENTE EN 16PX */
+body{
+    font-size: 16px;
+    font-family: "Zalando Sans Expanded", sans-serif;
+    background-color: var(--fondo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/*********************
+ * PALETA DE COLORES *
+ *********************/
+:root{
+    --fondo: #FDFAF6;
+    --sombra: #00000033;
+    --color-fuente: #333;
+    --blanco:#FFFFFF;
+}
+
+/**************************************
+* DELIMITA ANCHO, MARGENES Y POSICION *
+***************************************/
+.contenedor{
+    text-align: center;
+    padding: 3.5rem;
+    border-radius: 3rem;
+    box-shadow: 0rem 0.7rem 2rem var(--sombra);
+    color: var(--color-fuente);
+    margin: 0rem 15rem;
+}
+
+/***********************
+* TEXTO DEL CONTENEDOR *
+************************/
+.contenedor h1{
+    font-weight: 400;
+    font-size: 4rem;
+    margin-bottom: rem;
+}
+
+/*********************
+ * ESTILOS DEL BOTON *
+ *********************/
+.contenedor input{
+    text-transform: uppercase;
+    color: var(--color-fuente);
+    background-color: var(--fondo);
+    border: 0.2rem solid var(--color-fuente);
+    padding: 1.2rem 2.5rem;
+    border-radius: 3rem;
+    font-size: 2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/******************************************
+ * AL POSICIONAR EL CURSOR SOBRE EL BOTON *
+ ******************************************/
+.contenedor input:hover {
+    background-color: var(--color-fuente);
+    color: var(--fondo);
+    transform: scale(1.05);
+}
+
+/*********************
+ * ESTILOS DEL FOOTER *
+ *********************/
+.pie{
+    text-align: center;
+    position: absolute;
+    margin-bottom: 2rem;
+    bottom: 1rem;
+    font-size: 2rem;
+    color: var(--color-fuente);
+}
